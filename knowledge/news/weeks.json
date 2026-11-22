@@ -1,5 +1,48 @@
 [
   {
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "partial": true,
+    "researchedAt": "2026-11-22T21:30:00.000Z",
+    "digest": [
+      "The Limitless VGC upcoming list shows Regional Stuttgart on 28 November 2026 under Regulation Set M-C; no results exist yet.",
+      "Regulation M-C is listed as running until 2 December 2026; no official successor announcement was found."
+    ],
+    "coverage": [
+      "Researched 2026-11-22T21:30:00.000Z. Curated discovery, not an exhaustive scrape.",
+      "Limitless VGC upcoming list and the Stuttgart event page opened. victoryroad.pro, pikalytics.com and play.limitlesstcg.com could not be fetched (DNS blocked). The M-C end date comes from unopened search snippets and is unconfirmed. Official social posts, Liberty Note, labmaus and community threads were not checked."
+    ],
+    "articles": [
+      {
+        "id": "limitless-regional-stuttgart",
+        "title": "Regional Stuttgart",
+        "url": "https://limitlessvgc.com/tournaments/451",
+        "source": "Limitless VGC",
+        "publishedAt": "2026-11-28",
+        "category": "tournament",
+        "format": "Champions M-C · Regional",
+        "summary": "Event page for the Stuttgart Regional on 28 November 2026 listing Regulation Set M-C. No results or team lists are posted yet; the page only confirms schedule and format."
+      }
+    ],
+    "signals": []
+  },
+  {
+    "start": "2026-11-16",
+    "end": "2026-11-22",
+    "partial": false,
+    "researchedAt": "2026-11-22T21:30:00.000Z",
+    "digest": [
+      "No article for 16 to 22 November could be opened and verified in this run, so none is cited.",
+      "The Limitless VGC tournaments list showed no completed event after Regional Gdańsk (31 October); no rule change was found."
+    ],
+    "coverage": [
+      "Researched 2026-11-22T21:30:00.000Z. Curated discovery, not an exhaustive scrape.",
+      "Limitless VGC tournaments list opened with no November 2026 entry. victoryroad.pro, pikalytics.com and play.limitlesstcg.com could not be fetched (DNS blocked). Searches returned no November M-C results. Official social posts, Liberty Note, labmaus and community threads were not checked."
+    ],
+    "articles": [],
+    "signals": []
+  },
+  {
     "start": "2026-11-09",
     "end": "2026-11-15",
     "partial": true,
