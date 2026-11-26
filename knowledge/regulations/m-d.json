@@ -1,0 +1,20 @@
+{
+  "id": "M-D",
+  "game": "Pokemon Champions",
+  "battleType": "doubles",
+  "officialURL": "https://champions-news.pokemon-home.com/en/page/878.html",
+  "startsAt": "2026-12-02T02:00:00Z",
+  "endsAt": "2027-03-03T01:59:00Z",
+  "status": "upcoming",
+  "confidence": "official",
+  "verifiedAt": "2026-11-26",
+  "discoveredAt": "2026-11-26T17:11:52Z",
+  "engine": {
+    "verified": false,
+    "note": "Legality data for this regulation has not been verified against the pinned engine."
+  },
+  "showdownFormats": [],
+  "evidence": [
+    "https://champions-news.pokemon-home.com/en/page/878.html states December 2, 2026 to March 3, 2027 (retrieved 2026-11-26T17:11:52Z)"
+  ]
+}

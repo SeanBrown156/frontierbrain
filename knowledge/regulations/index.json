@@ -1,8 +1,8 @@
 {
   "active": "M-C",
-  "next": null,
-  "nextCheckAt": "2026-11-26T15:57:47Z",
-  "lastCheckedAt": "2026-11-19T15:57:47Z",
+  "next": "M-D",
+  "nextCheckAt": "2026-12-02T02:00:00Z",
+  "lastCheckedAt": "2026-11-26T17:11:52Z",
   "history": [],
   "lastError": null,
   "errorStreak": 0,

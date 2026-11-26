@@ -1,3 +1,13 @@
 {
-  "notices": []
+  "notices": [
+    {
+      "id": "reg-next-M-D",
+      "level": "info",
+      "title": "Regulation M-D announced",
+      "body": "M-D runs from December 2, 2026 to March 3, 2027 (UTC), per the official announcement. The app switches to it automatically once it has started and the changeover is confirmed. Your teams and data are not changed.",
+      "url": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "at": "2026-11-26T17:11:52Z",
+      "kind": "regulation"
+    }
+  ]
 }
