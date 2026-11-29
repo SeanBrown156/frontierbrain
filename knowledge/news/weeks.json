@@ -1,18 +1,44 @@
 [
   {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
     "partial": true,
-    "researchedAt": "2026-11-22T21:30:00.000Z",
+    "researchedAt": "2026-11-29T21:20:00.000Z",
     "digest": [
-      "The Limitless VGC upcoming list shows Regional Stuttgart on 28 November 2026 under Regulation Set M-C; no results exist yet.",
-      "Regulation M-C is listed as running until 2 December 2026; no official successor announcement was found."
+      "No articles for 30 November to 6 December exist yet at the time of research.",
+      "Regulation Set M-D is scheduled to begin on 2 December 2026 per the official announcement of 24 November."
     ],
     "coverage": [
-      "Researched 2026-11-22T21:30:00.000Z. Curated discovery, not an exhaustive scrape.",
-      "Limitless VGC upcoming list and the Stuttgart event page opened. victoryroad.pro, pikalytics.com and play.limitlesstcg.com could not be fetched (DNS blocked). The M-C end date comes from unopened search snippets and is unconfirmed. Official social posts, Liberty Note, labmaus and community threads were not checked."
+      "Researched 2026-11-29T21:20:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
+      "Nothing from this week could be checked yet; the M-D start date comes from the previous week's official announcement. victoryroad.pro could not be fetched (DNS blocked); community threads and social posts were not checked."
+    ],
+    "articles": [],
+    "signals": []
+  },
+  {
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "partial": false,
+    "researchedAt": "2026-11-29T21:20:00.000Z",
+    "digest": [
+      "The Pokémon Company announced on 24 November that Regulation Set M-D starts 2 December 2026 (6:00 p.m. PST) and ends 3 March 2027, with 24 newly eligible Pokémon and four new Mega Evolutions, including Mega Heatran and Mega Tatsugiri.",
+      "Regional Stuttgart (Regulation M-C, 28 November) had no results or team lists posted on Limitless when checked."
+    ],
+    "coverage": [
+      "Researched 2026-11-29T21:20:00.000Z. Curated discovery, not an exhaustive scrape.",
+      "Opened: pokemon.com M-C and M-D announcements, Limitless VGC tournaments list, Stuttgart event and teams pages, LAIC São Paulo event page. victoryroad.pro could not be fetched (DNS blocked). pikalytics.com, play.limitlesstcg.com, Liberty Note, labmaus, official social posts and community threads (r/VGC, r/PokemonChampions) were not checked. The full M-D roster list was not seen; the article points to the in-game roster screen. Note for the previous week: Limitless lists LAIC 2026-27 São Paulo (Regulation M-C, 652 players, 20 November, team lists posted at limitlessvgc.com/tournaments/450), which the 16-22 November entry did not capture."
     ],
     "articles": [
+      {
+        "id": "pokemon-reg-m-d-announcement",
+        "title": "Regulation Set M-D Is Coming to Pokémon Champions",
+        "url": "https://www.pokemon.com/us/news/regulation-set-m-d-is-coming-to-pokemon-champions",
+        "source": "Pokemon.com",
+        "publishedAt": "2026-11-24",
+        "category": "official",
+        "format": "Champions M-D · all ranked and official play",
+        "summary": "Official announcement: M-D runs 2 December 2026 6:00 p.m. PST to 3 March 2027 5:59 p.m. PST, adding 24 Pokémon (including Heatran, Dondozo, Tatsugiri) and four Mega Evolutions. Primary source; full roster not listed in the article."
+      },
       {
         "id": "limitless-regional-stuttgart",
         "title": "Regional Stuttgart",
@@ -21,10 +47,20 @@
         "publishedAt": "2026-11-28",
         "category": "tournament",
         "format": "Champions M-C · Regional",
-        "summary": "Event page for the Stuttgart Regional on 28 November 2026 listing Regulation Set M-C. No results or team lists are posted yet; the page only confirms schedule and format."
+        "summary": "Event page for the Stuttgart Regional on 28 November 2026 under Regulation Set M-C. When checked on 29 November it said results were not yet available and the teams page listed no team lists."
       }
     ],
-    "signals": []
+    "signals": [
+      {
+        "kind": "report",
+        "title": "Regulation M-D replaces M-C on 2 December",
+        "summary": "Official dates and additions for M-D were published on 24 November; M-C ends 1 December 5:59 p.m. PST per its own announcement.",
+        "whyItMatters": "Any M-C data or teams will need re-checking against the M-D roster once it is live; Stuttgart will likely be the last big M-C regional data point.",
+        "articleIds": [
+          "pokemon-reg-m-d-announcement"
+        ]
+      }
+    ]
   },
   {
     "start": "2026-11-16",
