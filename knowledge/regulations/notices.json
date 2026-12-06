@@ -8,6 +8,15 @@
       "url": "https://champions-news.pokemon-home.com/en/page/878.html",
       "at": "2026-11-26T17:11:52Z",
       "kind": "regulation"
+    },
+    {
+      "id": "reg-switched-M-D",
+      "level": "info",
+      "title": "Now on Regulation M-D",
+      "body": "Regulation M-C has ended and the official announcement confirms M-D has started. The app now calls M-D current. Your teams, replays and saved data are unchanged; legality data for M-D is not verified yet, so legality checks, calcs and usage here still come from the pinned M-C engine.",
+      "url": "https://champions-news.pokemon-home.com/en/page/878.html",
+      "at": "2026-12-06T23:33:33Z",
+      "kind": "regulation"
     }
   ]
 }
