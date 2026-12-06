@@ -1,16 +1,33 @@
 [
   {
-    "start": "2026-11-30",
-    "end": "2026-12-06",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
     "partial": true,
-    "researchedAt": "2026-11-29T21:20:00.000Z",
+    "researchedAt": "2026-12-06T21:15:00.000Z",
     "digest": [
-      "No articles for 30 November to 6 December exist yet at the time of research.",
-      "Regulation Set M-D is scheduled to begin on 2 December 2026 per the official announcement of 24 November."
+      "The week has not started at the time of research; no articles exist yet.",
+      "Regulation Set M-D is expected to be the active format (2 December 2026 to 3 March 2027 per the official announcement)."
     ],
     "coverage": [
-      "Researched 2026-11-29T21:20:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
-      "Nothing from this week could be checked yet; the M-D start date comes from the previous week's official announcement. victoryroad.pro could not be fetched (DNS blocked); community threads and social posts were not checked."
+      "Researched 2026-12-06T21:15:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
+      "Nothing from this week could be checked yet. Limitless upcoming events were not opened; several news sites were blocked by the session's network policy."
+    ],
+    "articles": [],
+    "signals": []
+  },
+  {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "partial": false,
+    "researchedAt": "2026-12-06T21:15:00.000Z",
+    "digest": [
+      "No article for 30 November to 6 December could be opened and verified in this run, so none is cited.",
+      "Regulation Set M-D was scheduled to go live on 2 December 2026 per the official 24 November announcement (previous week); search-result snippets from third-party sites agreed on the date, but their pages could not be opened."
+    ],
+    "coverage": [
+      "Researched 2026-12-06T21:15:00.000Z (the last day of the week). Curated discovery, not an exhaustive scrape.",
+      "Opened: Limitless VGC tournaments list (latest event listed is Regional Stuttgart, 28 November, which belongs to the previous week; nothing dated 1 December or later was listed; the upcoming-events page was not opened). Limitless Stuttgart statistics page, for reference only: its 'Most successful Pokémon' table shows Rillaboom 76 (53.90%), Sneasler 69 (48.94%), Kingambit 55 (39.01%), Incineroar 53 (37.59%), Basculegion 43 (30.50%); the shares imply a base of about 141 teams (the page's phase 2 field, not all 982 entrants), Regulation M-C, tournament data only.",
+      "Blocked by the session's network policy (host not resolvable): theclick.gg, ggrecon.com, insider-gaming.com, bulbapedia.bulbagarden.net, pikalytics.com. Search snippets only, not opened: Smogon M-D discussion thread, Pikalytics M-D pages, Victory Road regulations page. Not checked: Reddit threads, official social posts, Liberty Note, labmaus. No M-D tournament results or usage data were found."
     ],
     "articles": [],
     "signals": []
