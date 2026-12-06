@@ -194,8 +194,10 @@ test('knowledge/regulations/notices.json and the notices the routine writes matc
   for(const n of r.notices){assert.deepEqual(Object.keys(n).filter(k=>!['id','at','kind','level','title','body','url'].includes(k)),[]);}
 });
 test('regulationCheck --dry-run prints what it would do and writes nothing',async()=>{
+  const indexPath=resolve(CODE,'knowledge/regulations/index.json');
+  const before=readFileSync(indexPath,'utf8'); // the routine itself rewrites this file, so assert it is unchanged, not what it holds
   const n=net(withMD());
   const s=await regulationCheck({dryRun:true,force:true,now:T('2026-10-20T07:00:00Z'),fetchText:n.fetchText});
   assert.equal(s.dryRun,true);assert.equal(s.next,'M-D');assert.deepEqual(s.wrote,[]);assert.ok(s.wouldWrite!.includes('knowledge/regulations/index.json'));
-  assert.equal(JSON.parse(readFileSync(resolve(CODE,'knowledge/regulations/index.json'),'utf8')).next,null,'the committed index is untouched');
+  assert.equal(readFileSync(indexPath,'utf8'),before,'the committed index is untouched');
 });
