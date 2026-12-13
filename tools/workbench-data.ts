@@ -6,13 +6,9 @@ import {fetchText,parseUsage,pool} from './research.ts';
 import {loadGames,type Game} from './replays.ts';
 import {readStore,currentTeam,sameRoster,legacyTeams} from './workbench-store.ts';
 import type {Workbench,NewsWeek} from '../shared/workbench.ts';
+import {mergeNews,weekStart} from '../shared/news.ts';
+export {mergeNews,weekStart};
 
-export function weekStart(date:string):string{const d=new Date(date.slice(0,10)+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10);}
-// Weekly news comes from the repository (the news routine commits it to main) and from the data directory (a local
-// research run). Per week, the more recently researched copy wins, so neither silently shadows the other.
-export function mergeNews(...sources:NewsWeek[][]):NewsWeek[]{const byStart=new Map<string,NewsWeek>();
-  for(const w of sources.flat()){const had=byStart.get(w.start);if(!had||Date.parse(w.researchedAt)>Date.parse(had.researchedAt))byStart.set(w.start,w);}
-  return [...byStart.values()].sort((a,b)=>b.start.localeCompare(a.start));}
 async function newsWeeks(){const shipped=await readFile(resolve(CODE,'knowledge/news/weeks.json'),'utf8').then(t=>JSON.parse(t) as NewsWeek[]).catch(()=>[]);
   return mergeNews(shipped,await optionalJSON<NewsWeek[]>('knowledge/news/weeks.json',[]));}
 export function newsWindow(weeks:NewsWeek[],today=localDay()){

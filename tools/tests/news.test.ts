@@ -1,13 +1,11 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {resolve} from 'node:path';
-import {CODE} from '../io.ts';
-import {mergeNews,weekStart} from '../workbench-data.ts';
+import {mergeNews,weekStart} from '../../shared/news.ts';
 import type {NewsWeek} from '../../shared/workbench.ts';
 
 // The committed news file (written weekly by the frontier-brain-news routine) must match the dashboard's NewsWeek shape.
-const weeks=JSON.parse(readFileSync(resolve(CODE,'knowledge/news/weeks.json'),'utf8')) as NewsWeek[];
+const weeks=JSON.parse(readFileSync(new URL('../../knowledge/news/weeks.json',import.meta.url),'utf8')) as NewsWeek[];
 const DAY=/^\d{4}-\d{2}-\d{2}$/;
 test('knowledge/news/weeks.json: Monday–Sunday weeks, newest first, one entry per week',()=>{
   assert.ok(Array.isArray(weeks)&&weeks.length>0);
