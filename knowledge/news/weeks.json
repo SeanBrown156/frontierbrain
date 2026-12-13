@@ -1,19 +1,75 @@
 [
   {
-    "start": "2026-12-07",
-    "end": "2026-12-13",
+    "start": "2026-12-14",
+    "end": "2026-12-20",
     "partial": true,
-    "researchedAt": "2026-12-06T21:15:00.000Z",
+    "researchedAt": "2026-12-13T21:20:00.000Z",
     "digest": [
       "The week has not started at the time of research; no articles exist yet.",
-      "Regulation Set M-D is expected to be the active format (2 December 2026 to 3 March 2027 per the official announcement)."
+      "Limitless lists no official event between now and 16 January 2027."
     ],
     "coverage": [
-      "Researched 2026-12-06T21:15:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
-      "Nothing from this week could be checked yet. Limitless upcoming events were not opened; several news sites were blocked by the session's network policy."
+      "Researched 2026-12-13T21:20:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
+      "Only the Limitless upcoming-events list was checked for this week; online events, news sites and community threads were not."
     ],
     "articles": [],
     "signals": []
+  },
+  {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "partial": false,
+    "researchedAt": "2026-12-13T21:20:00.000Z",
+    "digest": [
+      "No official Regulation M-D event results were found for 7 to 13 December 2026; Limitless lists no event in this week, and its upcoming list starts on 16 January 2027.",
+      "Online M-D tournament teams are being aggregated by Pikalytics (page updated 9 December): in its top-200 sample Tailwind is the most common archetype and Rillaboom appears on 69.5% of teams."
+    ],
+    "coverage": [
+      "Researched 2026-12-13T21:20:00.000Z. Curated discovery, not an exhaustive scrape.",
+      "Opened: Limitless VGC tournaments list and upcoming list, Limitless Regional Las Vegas page (listed as 3 December, Regulation Set M-C, 984 players, winner Raghav Malaviya; it belongs to the 30 November week, which was already closed, so it is not cited here), Pikalytics top teams page (first 89 of 200 teams read; mixed online events, M-D, not a single event).",
+      "Not opened: search-result snippets only for Pikalytics M-D usage (Showdown ladder, about 23,900 games as of 11 December), Hoohbattletower, METAVGC and Nintendo Everything, because those hosts are outside the session's allowed domains or were not fetched. victoryroad.pro was unreachable and Reddit could not be fetched. Liberty Note, labmaus, official social posts and community threads were not checked, so no community signal is recorded."
+    ],
+    "articles": [
+      {
+        "id": "pikalytics-top-teams-m-d",
+        "title": "Best Pokemon Champions Teams - Reg M-D (December 2026)",
+        "url": "https://www.pikalytics.com/topteams",
+        "source": "Pikalytics",
+        "publishedAt": "2026-12-09",
+        "category": "tournament",
+        "format": "Champions M-D · online community tournaments",
+        "summary": "Composite page (updated 9 December) listing top teams from recent online M-D events (for example Covert Cloak Champions #1, Tartan Takedown 46, Beans VGC! #7) with archetype and Pokémon shares over its top-200 sample of 3,333 teams. Composite and mixed events, so cross-check only; I read only the first 89 teams."
+      },
+      {
+        "id": "limitless-upcoming-events",
+        "title": "Upcoming tournaments",
+        "url": "https://limitlessvgc.com/tournaments/upcoming",
+        "source": "Limitless VGC",
+        "publishedAt": "2026-12-13",
+        "category": "official",
+        "format": "Champions · official circuit schedule",
+        "summary": "Limitless lists 23 upcoming events, the first being Regional Sydney and Regional Atlanta on 16 January 2027; regulations are not shown. A schedule, not results."
+      }
+    ],
+    "signals": [
+      {
+        "kind": "measured",
+        "title": "Tailwind leads online M-D top teams",
+        "summary": "In Pikalytics' top-200 sample of 3,333 online M-D teams (updated 9 December), archetypes were Tailwind 61.5% (123 teams), Trick Room 23.5% (47), Sun 16.5% (33), Snow 9.5% (19) and Rain 6.5% (13); Rillaboom appeared on 69.5% and Raichu-Mega-Y was the most used Mega at 28.5%.",
+        "whyItMatters": "Early M-D picture from online events only, not official events or ladder, from a composite site; shares overlap because teams can count in several archetypes.",
+        "articleIds": [
+          "pikalytics-top-teams-m-d"
+        ]
+      },
+      {
+        "kind": "report",
+        "title": "No official M-D events until mid-January",
+        "summary": "Limitless' upcoming list shows no event before 16 January 2027, so M-D evidence in the coming weeks will come from online events and ladder.",
+        "articleIds": [
+          "limitless-upcoming-events"
+        ]
+      }
+    ]
   },
   {
     "start": "2026-11-30",
