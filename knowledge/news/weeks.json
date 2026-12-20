@@ -1,19 +1,78 @@
 [
   {
-    "start": "2026-12-14",
-    "end": "2026-12-20",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
     "partial": true,
-    "researchedAt": "2026-12-13T21:20:00.000Z",
+    "researchedAt": "2026-12-20T21:20:00.000Z",
     "digest": [
       "The week has not started at the time of research; no articles exist yet.",
-      "Limitless lists no official event between now and 16 January 2027."
+      "Limitless lists no official event before 16 January 2027."
     ],
     "coverage": [
-      "Researched 2026-12-13T21:20:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
+      "Researched 2026-12-20T21:20:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
       "Only the Limitless upcoming-events list was checked for this week; online events, news sites and community threads were not."
     ],
-    "articles": [],
+    "articles": [
+      {
+        "id": "limitless-upcoming-events",
+        "title": "Upcoming tournaments",
+        "url": "https://limitlessvgc.com/tournaments/upcoming",
+        "source": "Limitless VGC",
+        "publishedAt": "2026-12-20",
+        "category": "official",
+        "format": "Champions · official events (format not stated on page)",
+        "summary": "Limitless's upcoming list begins with Regional Sydney and Regional Atlanta on 16 January 2027, so no official event falls in this week. The page does not state the regulation for these events."
+      }
+    ],
     "signals": []
+  },
+  {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "partial": false,
+    "researchedAt": "2026-12-20T21:20:00.000Z",
+    "digest": [
+      "No official event results were found for 14 to 20 December 2026; Limitless lists none between Regional Las Vegas (3 December) and 16 January 2027.",
+      "Pikalytics' aggregate of online Reg M-D tournaments (updated 18 December, top 200 of 6,844 teams) shows Tailwind on 58.0% of teams and Rillaboom on 61.0%, down from 69.5% in its 9 December snapshot of a different sample."
+    ],
+    "coverage": [
+      "Researched 2026-12-20T21:20:00.000Z. Curated discovery, not an exhaustive scrape.",
+      "Opened: Limitless tournaments list and upcoming list, Pikalytics top teams page (first half of about 200k characters read; mixed online M-D events, not a single event; the earlier snapshot used a different sample size so the change is indicative only).",
+      "Blocked or not opened: Bulbapedia Regulation Set M-D returned 403; search snippets only for Insider Gaming, Nintendo Everything and others on M-D (live 2 December 2026 to 3 March 2027), not opened, so not cited. Victory Road, Liberty Note, labmaus, official social posts, Reddit threads were not checked; no community signal recorded."
+    ],
+    "articles": [
+      {
+        "id": "pikalytics-top-teams-m-d",
+        "title": "Best Pokemon Champions Teams - Reg M-D",
+        "url": "https://www.pikalytics.com/topteams",
+        "source": "Pikalytics",
+        "publishedAt": "2026-12-18",
+        "category": "tournament",
+        "format": "Champions M-D · online community tournaments",
+        "summary": "Composite page (updated 18 December) of recent online M-D community events (for example Maddo's Cup #14, Tartan Takedown 46 and 47, Alpensee Tour #86 to #88) tracking 6,844 teams; shares are over its top-200 sample. Composite and mixed events, so cross-check only; I read only the first half of the page."
+      },
+      {
+        "id": "limitless-upcoming-events",
+        "title": "Upcoming tournaments",
+        "url": "https://limitlessvgc.com/tournaments/upcoming",
+        "source": "Limitless VGC",
+        "publishedAt": "2026-12-20",
+        "category": "official",
+        "format": "Champions · official events (format not stated on page)",
+        "summary": "Limitless's upcoming list begins with Regional Sydney and Regional Atlanta on 16 January 2027, so no official event falls in this week. The page does not state the regulation for these events."
+      }
+    ],
+    "signals": [
+      {
+        "kind": "measured",
+        "title": "Online M-D teams lean Tailwind with Rillaboom",
+        "summary": "In Pikalytics' top-200 sample of 6,844 tracked online Reg M-D teams, Tailwind is 58.0% (116), Trick Room 23.0%, Sun 20.0%, Rain 11.0%, Sand 6.0%; Rillaboom is on 61.0% and Raichu-Mega-Y is the most-used Mega at 27.5%.",
+        "whyItMatters": "Online community events are a composite, not official-event Day 2 lists, so treat as a cross-check; archetype shares overlap.",
+        "articleIds": [
+          "pikalytics-top-teams-m-d"
+        ]
+      }
+    ]
   },
   {
     "start": "2026-12-07",
