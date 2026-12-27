@@ -1,16 +1,16 @@
 [
   {
-    "start": "2026-12-21",
-    "end": "2026-12-27",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
     "partial": true,
-    "researchedAt": "2026-12-20T21:20:00.000Z",
+    "researchedAt": "2026-12-27T21:10:00.000Z",
     "digest": [
-      "The week has not started at the time of research; no articles exist yet.",
+      "The week has just begun; no articles are recorded yet.",
       "Limitless lists no official event before 16 January 2027."
     ],
     "coverage": [
-      "Researched 2026-12-20T21:20:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
-      "Only the Limitless upcoming-events list was checked for this week; online events, news sites and community threads were not."
+      "Researched 2026-12-27T21:10:00.000Z, before the week began. Curated discovery, not an exhaustive scrape.",
+      "Only the Limitless tournaments and upcoming lists were checked for this week; online events, news sites and community threads were not."
     ],
     "articles": [
       {
@@ -18,13 +18,61 @@
         "title": "Upcoming tournaments",
         "url": "https://limitlessvgc.com/tournaments/upcoming",
         "source": "Limitless VGC",
-        "publishedAt": "2026-12-20",
+        "publishedAt": "2026-12-27",
         "category": "official",
-        "format": "Champions · official events (format not stated on page)",
-        "summary": "Limitless's upcoming list begins with Regional Sydney and Regional Atlanta on 16 January 2027, so no official event falls in this week. The page does not state the regulation for these events."
+        "format": "Champions · official circuit schedule (regulation not stated on page)",
+        "summary": "Limitless's upcoming list begins with Regional Sydney and Regional Atlanta on 16 January 2027, so no official event falls in this week. The page does not state the regulation."
       }
     ],
     "signals": []
+  },
+  {
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "partial": false,
+    "researchedAt": "2026-12-27T21:10:00.000Z",
+    "digest": [
+      "No official event results exist for 21 to 27 December 2026: Limitless's tournament list ends at Regional Las Vegas (3 December) and its upcoming list starts on 16 January 2027.",
+      "Pikalytics' aggregate of online Reg M-D tournaments (updated 24 December, 9,994 teams tracked, top-200 sample) shows Tailwind on 58.5% and Rillaboom on 62.0% of sampled teams, essentially unchanged from its 18 December snapshot."
+    ],
+    "coverage": [
+      "Researched 2026-12-27T21:10:00.000Z. Curated discovery, not an exhaustive scrape.",
+      "Opened: Limitless tournaments list and upcoming list; Pikalytics top teams page (first 100,000 of about 221,000 characters read; mixed online M-D events, not a single event).",
+      "Search snippets only, not opened and so not cited: reports that Global Challenge III, an online Champions doubles event under Reg M-D, ran 25 to 28 December 2026. Victory Road and The Click were unreachable from this session (domains not allowed), Bulbapedia and Insider Gaming returned 403. Liberty Note, labmaus, official social posts and Reddit were not checked, so no community signal is recorded."
+    ],
+    "articles": [
+      {
+        "id": "pikalytics-top-teams-m-d",
+        "title": "Best Pokemon Champions Teams - Reg M-D",
+        "url": "https://www.pikalytics.com/topteams",
+        "source": "Pikalytics",
+        "publishedAt": "2026-12-24",
+        "category": "tournament",
+        "format": "Champions M-D · online community tournaments",
+        "summary": "Composite page (updated 24 December) of recent online M-D community events (for example Glory of Champions #4, Maddo's Cup #14, Alpensee Tour #89) tracking 9,994 teams; shares are over its top-200 sample. Composite and mixed events, so cross-check only; I read only the first part of the page."
+      },
+      {
+        "id": "limitless-upcoming-events",
+        "title": "Upcoming tournaments",
+        "url": "https://limitlessvgc.com/tournaments/upcoming",
+        "source": "Limitless VGC",
+        "publishedAt": "2026-12-27",
+        "category": "official",
+        "format": "Champions · official circuit schedule (regulation not stated on page)",
+        "summary": "Limitless's upcoming list begins with Regional Sydney and Regional Atlanta on 16 January 2027, and its completed list ends with Regional Las Vegas on 3 December, so no official event falls in this week. The page does not state the regulation."
+      }
+    ],
+    "signals": [
+      {
+        "kind": "measured",
+        "title": "Online M-D teams still lean Tailwind with Rillaboom",
+        "summary": "In Pikalytics' 24 December top-200 sample (of 9,994 teams tracked, mixed online M-D events), Tailwind is the archetype on 117 teams (58.5%) and Rillaboom is on 124 (62.0%). Sneasler appears on 94 (47.0%), Basculegion 66 (33.0%), Heatran 60 (30.0%) and Raichu 56 (28.0%); Mega Raichu Y is the most-used Mega at 26.0%. Percentages other than the page's Rillaboom and Mega figures are counts divided by 200.",
+        "whyItMatters": "Online community events, not official-event Day 2 lists, so it describes the online scene and is not a prediction for Regionals.",
+        "articleIds": [
+          "pikalytics-top-teams-m-d"
+        ]
+      }
+    ]
   },
   {
     "start": "2026-12-14",
